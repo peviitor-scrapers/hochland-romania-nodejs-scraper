@@ -10,11 +10,11 @@
 | Location | JUD. MUREŞ, MUN. SIGHIŞOARA, STR. NICOLAE TITULESCU, NR.3A |
 | Website | [https://hochland.ro](https://hochland.ro) |
 | Careers | [https://hochland.ro/cariere/](https://hochland.ro/cariere/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-03T05:48:52.126Z_
+_Generated: 2026-12-04T06:30:32.162Z_
 
 ### Reprezentant vanzari (contract 2 ani)
 
