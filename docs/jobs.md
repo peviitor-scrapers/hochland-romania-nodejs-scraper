@@ -10,11 +10,18 @@
 | Location | JUD. MUREŞ, MUN. SIGHIŞOARA, STR. NICOLAE TITULESCU, NR.3A |
 | Website | [https://hochland.ro](https://hochland.ro) |
 | Careers | [https://hochland.ro/cariere/](https://hochland.ro/cariere/) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-08T17:22:32.759Z_
+_Generated: 2026-12-09T19:35:13.911Z_
+
+### Senior Brand Manager
+
+- **URL:** [https://hochland.ro/cariere/senior-brand-manager/](https://hochland.ro/cariere/senior-brand-manager/)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
 
 ### Reprezentant vanzari (contract 2 ani)
 
@@ -56,13 +63,6 @@ _Generated: 2026-12-08T17:22:32.759Z_
 - **URL:** [https://hochland.ro/cariere/specialist-rd-junior/](https://hochland.ro/cariere/specialist-rd-junior/)
 - **Work Mode:** on-site
 - **Location:** Sovata
-- **Status:** scraped
-
-### JUNIOR BRAND MANAGER
-
-- **URL:** [https://hochland.ro/cariere/junior-brand-manager/](https://hochland.ro/cariere/junior-brand-manager/)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Coordonator Sănătate și Securitate în Muncă (SSM)
