@@ -14,7 +14,7 @@
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-14T18:13:52.491Z_
+_Generated: 2026-12-14T23:45:56.007Z_
 
 ### Senior Brand Manager
 
