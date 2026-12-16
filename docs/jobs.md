@@ -12,9 +12,16 @@
 | Careers | [https://hochland.ro/cariere/](https://hochland.ro/cariere/) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (12)
+## Current Job Listings (13)
 
-_Generated: 2026-12-16T01:42:04.247Z_
+_Generated: 2026-12-16T16:26:32.996Z_
+
+### Operator Productie
+
+- **URL:** [https://hochland.ro/cariere/operator-productie/](https://hochland.ro/cariere/operator-productie/)
+- **Work Mode:** on-site
+- **Location:** Sighisoara
+- **Status:** scraped
 
 ### Senior Brand Manager
 
