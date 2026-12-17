@@ -10,11 +10,18 @@
 | Location | JUD. MUREŞ, MUN. SIGHIŞOARA, STR. NICOLAE TITULESCU, NR.3A |
 | Website | [https://hochland.ro](https://hochland.ro) |
 | Careers | [https://hochland.ro/cariere/](https://hochland.ro/cariere/) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (13)
+## Current Job Listings (14)
 
-_Generated: 2026-12-16T16:26:32.996Z_
+_Generated: 2026-12-17T12:00:45.391Z_
+
+### Laborant
+
+- **URL:** [https://hochland.ro/cariere/laborant/](https://hochland.ro/cariere/laborant/)
+- **Work Mode:** on-site
+- **Location:** Sovata
+- **Status:** scraped
 
 ### Operator Productie
 
