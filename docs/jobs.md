@@ -10,11 +10,11 @@
 | Location | JUD. MUREŞ, MUN. SIGHIŞOARA, STR. NICOLAE TITULESCU, NR.3A |
 | Website | [https://hochland.ro](https://hochland.ro) |
 | Careers | [https://hochland.ro/cariere/](https://hochland.ro/cariere/) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-31T13:37:25.266Z_
+_Generated: 2027-01-02T12:45:09.906Z_
 
 ### Laborant
 
